@@ -1,6 +1,12 @@
 {
     "name": "b13/graceful-cache",
     "description": "TYPO3 cache backends which do not always have to be enabled",
+    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=graceful-cache",
+    "support": {
+        "docs": "https://github.com/b13/graceful-cache#readme",
+        "source": "https://github.com/b13/graceful-cache",
+        "issues": "https://github.com/b13/graceful-cache/issues"
+    },
     "type": "typo3-cms-extension",
     "license": [
         "GPL-2.0-or-later"
